@@ -1,0 +1,721 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Welcome to Royal Taste Restaurant - Indulge in premium Starters, Biryani, Veg, Non-Veg, Chinese, Desserts & Drinks. A luxury dark-themed fine dining experience.">
+    <meta name="keywords" content="Royal Taste Restaurant, fine dining, Indian cuisine, Biryani, Chinese food, luxury cafe, table booking">
+    <meta name="author" content="Royal Taste Restaurant">
+    
+    <title>Royal Taste Restaurant | Fine Dining & Luxury Culinary</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Loading Animation Screen -->
+    <div id="loader" class="loader-container">
+        <div class="loader-content">
+            <div class="loader-spinner"></div>
+            <h2 class="loader-title"><span class="logo-accent">ROYAL</span> TASTE</h2>
+            <p>Preparing culinary perfection...</p>
+        </div>
+    </div>
+
+    <!-- Header & Navigation -->
+    <header class="navbar" id="main-nav">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <span class="logo-accent">ROYAL</span>TASTE
+            </a>
+            
+            <nav class="nav-menu" id="nav-menu">
+                <a href="#hero" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#menu" class="nav-link">Menu</a>
+                <a href="#gallery" class="nav-link">Gallery</a>
+                <a href="#testimonials" class="nav-link">Reviews</a>
+                <a href="#faq" class="nav-link">FAQ</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+            
+            <div class="nav-actions">
+                <a href="#reservation" class="btn btn-primary btn-sm">Book Table</a>
+                <button class="mobile-menu-toggle" id="menu-toggle" aria-label="Toggle navigation menu">
+                    <i data-lucide="menu"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="hero-bg-overlay"></div>
+            <div class="container hero-content animate-fade-in">
+                <span class="badge">ROYAL TASTE • FINEST IN TOWN</span>
+                <h1 class="hero-title">Experience the Taste of <br><span class="text-accent text-serif">Royal Heritage</span></h1>
+                <p class="hero-subtitle">Indulge in a curated symphony of authentic flavors, premium ingredients, and majestic hospitality crafted by award-winning chefs.</p>
+                <div class="hero-ctas">
+                    <a href="#menu" class="btn btn-primary">Explore Menu</a>
+                    <a href="#reservation" class="btn btn-secondary">Book a Table</a>
+                </div>
+            </div>
+            
+            <!-- Quick Features / Special Offers bar -->
+            <div class="hero-specials">
+                <div class="container specials-grid">
+                    <div class="special-card">
+                        <i data-lucide="sparkles" class="special-icon"></i>
+                        <div>
+                            <h4>100% Royal Quality</h4>
+                            <p>Premium farm-to-table ingredients</p>
+                        </div>
+                    </div>
+                    <div class="special-card">
+                        <i data-lucide="ticket-percent" class="special-icon"></i>
+                        <div>
+                            <h4>Flat 15% Off</h4>
+                            <p>On your first online reservation</p>
+                        </div>
+                    </div>
+                    <div class="special-card">
+                        <i data-lucide="clock" class="special-icon"></i>
+                        <div>
+                            <h4>Midnight Cravings</h4>
+                            <p>Open till 1:00 AM every night</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section about-section scroll-reveal">
+            <div class="container">
+                <div class="grid grid-2">
+                    <div class="about-visual">
+                        <div class="glass-image-wrapper">
+                            <img src="images/mughlai_feast.png" alt="Chef Devendra" class="dish-img">
+                            <div class="badge-float">
+                                <span class="badge-number">4.9★</span>
+                                <span class="badge-label">15,000+ Reviews</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-text">
+                        <span class="section-tag">Royal Story & Heritage</span>
+                        <h2 class="section-title">The Art of Majestic <br><span class="text-accent text-serif">Culinary Crafting</span></h2>
+                        <p class="section-description">Founded with a vision to recreate royal tandoori and heritage Mughlai kitchens, Royal Taste combines ancient secret spice blends with contemporary culinary presentation.</p>
+                        
+                        <div class="about-info-tabs">
+                            <div class="about-tab-item active" data-tab="mission">Our Mission</div>
+                            <div class="about-tab-item" data-tab="hygiene">Hygiene & Safety</div>
+                            <div class="about-tab-item" data-tab="experience">Chef's Profile</div>
+                        </div>
+                        
+                        <div class="about-tab-content" id="tab-mission">
+                            <p>To serve culinary absolute perfection, keeping heritage recipes alive while providing a luxurious fine dining experience that touches the soul.</p>
+                        </div>
+                        <div class="about-tab-content hidden" id="tab-hygiene">
+                            <p>We are a double-sanitized facility. Daily temperature logs, contactless ordering options, 100% RO filtered water, and certified grade-A kitchen protocols are followed strictly.</p>
+                        </div>
+                        <div class="about-tab-content hidden" id="tab-experience">
+                            <p>Head Chef Devendra Singh brings 18+ years of expertise in tandoor roasting and slow-cook dum biryanis from five-star kitchens across Delhi and Lucknow.</p>
+                        </div>
+
+                        <div class="about-highlights">
+                            <div class="highlight-item">
+                                <i data-lucide="check-circle" class="text-accent"></i>
+                                <span>Fresh Ground Organic Spices</span>
+                            </div>
+                            <div class="highlight-item">
+                                <i data-lucide="check-circle" class="text-accent"></i>
+                                <span>Clay Tandoor Roasting</span>
+                            </div>
+                            <div class="highlight-item">
+                                <i data-lucide="check-circle" class="text-accent"></i>
+                                <span>Elite Hygiene Standards</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Menu Section -->
+        <section id="menu" class="section menu-section scroll-reveal">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-tag">Our Culinary Vault</span>
+                    <h2 class="section-title">The Royal Menu</h2>
+                    <p class="section-description max-w-sm mx-auto">Savor our curated multi-cuisine choices frothed, grilled, and baked to perfection.</p>
+                </div>
+
+                <!-- Menu Filters -->
+                <div class="menu-filters-container">
+                    <button class="filter-btn active" data-filter="all">All Items</button>
+                    <button class="filter-btn" data-filter="starters">Starters</button>
+                    <button class="filter-btn" data-filter="veg">Veg</button>
+                    <button class="filter-btn" data-filter="non-veg">Non-Veg</button>
+                    <button class="filter-btn" data-filter="chinese">Chinese</button>
+                    <button class="filter-btn" data-filter="biryani">Biryani</button>
+                    <button class="filter-btn" data-filter="desserts">Desserts</button>
+                    <button class="filter-btn" data-filter="drinks">Drinks</button>
+                </div>
+
+                <!-- Menu Grid -->
+                <div class="menu-grid" id="menu-items">
+                    
+                    <!-- Starters -->
+                    <div class="menu-card" data-category="starters">
+                        <div class="menu-image-container">
+                            <img src="images/mughlai_feast.png" alt="Hara Bhara Kebab" class="dish-img">
+                            <span class="menu-tag">Best Seller</span>
+                        </div>
+                        <div class="menu-card-header">
+                            <h3 class="menu-item-title">Hara Bhara Kebab</h3>
+                            <span class="menu-item-price">₹260</span>
+                        </div>
+                        <p class="menu-item-desc">Crisp spiced patties made of fresh spinach, peas, and cottage cheese core, pan-seared with ghee.</p>
+                    </div>
+
+                    <div class="menu-card" data-category="starters">
+                        <div class="menu-image-container">
+                            <img src="images/mughlai_feast.png" alt="Paneer Tikka Angara" class="dish-img">
+                        </div>
+                        <div class="menu-card-header">
+                            <h3 class="menu-item-title">Paneer Tikka Angara</h3>
+                            <span class="menu-item-price">₹340</span>
+                        </div>
+                        <p class="menu-item-desc">Tandoor-charred cottage cheese cubes marinated in premium yoghurt and spicy red chilli paste.</p>
+                    </div>
+
+                    <!-- Veg -->
+                    <div class="menu-card" data-category="veg">
+                        <div class="menu-image-container">
+                            <img src="images/mughlai_feast.png" alt="Paneer Butter Masala" class="dish-img">
+                            <span class="menu-tag">Chef Choice</span>
+                        </div>
+                        <div class="menu-card-header">
+                            <h3 class="menu-item-title">Paneer Butter Masala</h3>
+                            <span class="menu-item-price">₹380</span>
+                        </div>
+                        <p class="menu-item-desc">Rich and velvety fresh cottage cheese cooked in a butter-rich tomato-cashew nut onion gravy.</p>
+                    </div>
+
+                    <div class="menu-card" data-category="veg">
+                        <div class="menu-image-container">
+                            <img src="images/mughlai_feast.png" alt="Dal Makhani Bukhara" class="dish-img">
+                        </div>
+                        <div class="menu-card-header">
+                            <h3 class="menu-item-title">Dal Makhani Bukhara</h3>
+                            <span class="menu-item-price">₹320</span>
+                        </div>
+                        <p class="menu-item-desc">Black lentils slow-cooked overnight with fresh cream, butter, and hand-milled spices.</p>
+                    </div>
+
+                    <!-- Non-Veg -->
+                    <div class="menu-card" data-category="non-veg">
+                        <div class="menu-image-container">
+                            <img src="images/mughlai_feast.png" alt="Nawabi Butter Chicken" class="dish-img">
+                            <span class="menu-tag">Must Try</span>
+                        </div>
+                        <div class="menu-card-header">
+                            <h3 class="menu-item-title">Nawabi Butter Chicken</h3>
+                            <span class="menu-item-price">₹460</span>
+                        </div>
+                        <p class="menu-item-desc">Tandoori grilled chicken shreds simmered in a rich tomato, butter, honey, and fresh cream sauce.</p>
+                    </div>
+
+                    <div class="menu-card" data-category="non-veg">
+                        <div class="menu-image-container">
+                            <img src="images/mughlai_feast.png" alt="Rogan Josh Awadh" class="dish-img">
+                        </div>
+                        <div class="menu-card-header">
+                            <h3 class="menu-item-title">Rogan Josh Awadh</h3>
+                            <span class="menu-item-price">₹540</span>
+                        </div>
+                        <p class="menu-item-desc">Slow-cooked tender lamb shoulder in rich red chilli, saffron, and traditional spice gravy.</p>
+                    </div>
+
+                    <!-- Chinese -->
+                    <div class="menu-card" data-category="chinese">
+                        <div class="menu-image-container">
+                            <img src="images/mughlai_feast.png" alt="Veg Manchurian Dry" class="dish-img">
+                        </div>
+                        <div class="menu-card-header">
+                            <h3 class="menu-item-title">Veg Manchurian Dry</h3>
+                            <span class="menu-item-price">₹290</span>
+                        </div>
+                        <p class="menu-item-desc">Fried vegetable balls tossed in dark soy sauce, fresh garlic, ginger, and green spring onions.</p>
+                    </div>
+
+                    <div class="menu-card" data-category="chinese">
+                        <div class="menu-image-container">
+                            <img src="images/mughlai_feast.png" alt="Chilli Paneer Gravy" class="dish-img">
+                        </div>
+                        <div class="menu-card-header">
+                            <h3 class="menu-item-title">Chilli Paneer Gravy</h3>
+                            <span class="menu-item-price">₹320</span>
+                        </div>
+                        <p class="menu-item-desc">Wok-tossed paneer chunks with bell peppers and green chillies in a spicy tangy dark sauce.</p>
+                    </div>
+
+                    <!-- Biryani -->
+                    <div class="menu-card" data-category="biryani">
+                        <div class="menu-image-container">
+                            <img src="images/mughlai_feast.png" alt="Royal Mutton Dum Biryani" class="dish-img">
+                            <span class="menu-tag">Royal Special</span>
+                        </div>
+                        <div class="menu-card-header">
+                            <h3 class="menu-item-title">Royal Mutton Dum Biryani</h3>
+                            <span class="menu-item-price">₹580</span>
+                        </div>
+                        <p class="menu-item-desc">Basmati rice and marinated spring lamb slow-cooked in hand-sealed clay pots with saffron and rose water.</p>
+                    </div>
+
+                    <div class="menu-card" data-category="biryani">
+                        <div class="menu-image-container">
+                            <img src="images/mughlai_feast.png" alt="Zaffrani Subz Biryani" class="dish-img">
+                        </div>
+                        <div class="menu-card-header">
+                            <h3 class="menu-item-title">Zaffrani Subz Biryani</h3>
+                            <span class="menu-item-price">₹380</span>
+                        </div>
+                        <p class="menu-item-desc">Aromatic long grain rice layered with fresh garden vegetables, mint leaves, and saffron extract.</p>
+                    </div>
+
+                    <!-- Desserts -->
+                    <div class="menu-card" data-category="desserts">
+                        <div class="menu-image-container">
+                            <img src="images/royal_dessert.png" alt="Shahi Tukda Saffron" class="dish-img">
+                        </div>
+                        <div class="menu-card-header">
+                            <h3 class="menu-item-title">Shahi Tukda Saffron</h3>
+                            <span class="menu-item-price">₹220</span>
+                        </div>
+                        <p class="menu-item-desc">Ghee-fried bread soaked in cardamom rabri syrup, finished with dry almonds and silver leaf varq.</p>
+                    </div>
+
+                    <div class="menu-card" data-category="desserts">
+                        <div class="menu-image-container">
+                            <img src="images/royal_dessert.png" alt="Elaneer Payasam" class="dish-img">
+                        </div>
+                        <div class="menu-card-header">
+                            <h3 class="menu-item-title">Elaneer Payasam</h3>
+                            <span class="menu-item-price">₹180</span>
+                        </div>
+                        <p class="menu-item-desc">Creamy dessert made with tender coconut pulp, condensed milk, and flavored cardamom pods.</p>
+                    </div>
+
+                    <!-- Drinks -->
+                    <div class="menu-card" data-category="drinks">
+                        <div class="menu-image-container">
+                            <img src="images/royal_dessert.png" alt="Royal Mango Lassi" class="dish-img">
+                        </div>
+                        <div class="menu-card-header">
+                            <h3 class="menu-item-title">Royal Mango Lassi</h3>
+                            <span class="menu-item-price">₹140</span>
+                        </div>
+                        <p class="menu-item-desc">Creamy frothed yoghurt blended with ripe Alphonso mangoes and crushed pistachios.</p>
+                    </div>
+
+                    <div class="menu-card" data-category="drinks">
+                        <div class="menu-image-container">
+                            <img src="images/royal_dessert.png" alt="Mint Masala Mojito" class="dish-img">
+                        </div>
+                        <div class="menu-card-header">
+                            <h3 class="menu-item-title">Mint Masala Mojito</h3>
+                            <span class="menu-item-price">₹160</span>
+                        </div>
+                        <p class="menu-item-desc">Freshly crushed mint leaves, lime juice, black salt, and roasted cumin topped with soda fizz.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery Section -->
+        <section id="gallery" class="section gallery-section scroll-reveal">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-tag">Visual Feast</span>
+                    <h2 class="section-title">Royal Gallery</h2>
+                    <p class="section-description max-w-sm mx-auto">Take a glimpse of our kitchen craft, fine dining setups, and mouthwatering signatures.</p>
+                </div>
+
+                <div class="gallery-grid">
+                    <div class="gallery-item">
+                        <img src="images/mughlai_feast.png" alt="Tandoor Grill Setup" class="dish-img">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/mughlai_feast.png" alt="Signature Mughlai Thali" class="dish-img">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/restaurant_hero.png" alt="Lounge Fine-Dining Area" class="dish-img">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/mughlai_feast.png" alt="Dum Biryani Preparation" class="dish-img">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/royal_dessert.png" alt="Handcrafted Mocktails" class="dish-img">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/royal_dessert.png" alt="Shahi Dessert Plating" class="dish-img">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section id="testimonials" class="section testimonials-section scroll-reveal">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-tag">Patron Love</span>
+                    <h2 class="section-title">Testimonials</h2>
+                    <p class="section-description max-w-sm mx-auto">Hear what our royal guests say about their majestic dining experience.</p>
+                </div>
+
+                <!-- Review Slider -->
+                <div class="testimonials-slider-container">
+                    <div class="testimonials-slider" id="testimonials-slider">
+                        
+                        <!-- Slide 1 -->
+                        <div class="testimonial-slide active">
+                            <div class="rating-stars">
+                                <i data-lucide="star" class="star-fill"></i>
+                                <i data-lucide="star" class="star-fill"></i>
+                                <i data-lucide="star" class="star-fill"></i>
+                                <i data-lucide="star" class="star-fill"></i>
+                                <i data-lucide="star" class="star-fill"></i>
+                            </div>
+                            <p class="testimonial-comment">"The Mutton Dum Biryani was exceptionally rich and tender! Saffron aromatics were perfectly balanced. Truly lives up to the Royal Taste name!"</p>
+                            <h4 class="testimonial-author">Vikram Malhotra</h4>
+                            <span class="testimonial-designation">Food Critic, Delhi Eats</span>
+                        </div>
+
+                        <!-- Slide 2 -->
+                        <div class="testimonial-slide">
+                            <div class="rating-stars">
+                                <i data-lucide="star" class="star-fill"></i>
+                                <i data-lucide="star" class="star-fill"></i>
+                                <i data-lucide="star" class="star-fill"></i>
+                                <i data-lucide="star" class="star-fill"></i>
+                                <i data-lucide="star" class="star-fill"></i>
+                            </div>
+                            <p class="testimonial-comment">"Incredible hospitality and absolute elite standards of hygiene. The Paneer Butter Masala combined with Truffle Naan is pure heaven."</p>
+                            <h4 class="testimonial-author">Dr. Ananya Iyer</h4>
+                            <span class="testimonial-designation">Regular Guest</span>
+                        </div>
+
+                        <!-- Slide 3 -->
+                        <div class="testimonial-slide">
+                            <div class="rating-stars">
+                                <i data-lucide="star" class="star-fill"></i>
+                                <i data-lucide="star" class="star-fill"></i>
+                                <i data-lucide="star" class="star-fill"></i>
+                                <i data-lucide="star" class="star-fill"></i>
+                                <i data-lucide="star" class="star-fill"></i>
+                            </div>
+                            <p class="testimonial-comment">"The Shahi Tukda is to die for. You can tell they use actual saffron, authentic thick rabri and premium dry fruits. 10/10 service!"</p>
+                            <h4 class="testimonial-author">Rohan Mehra</h4>
+                            <span class="testimonial-designation">Corporate Event Manager</span>
+                        </div>
+                    </div>
+
+                    <!-- Slide Controls -->
+                    <div class="slider-controls">
+                        <button class="slider-arrow" id="prev-review" aria-label="Previous Review">
+                            <i data-lucide="chevron-left"></i>
+                        </button>
+                        <button class="slider-arrow" id="next-review" aria-label="Next Review">
+                            <i data-lucide="chevron-right"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section id="faq" class="section faq-section scroll-reveal">
+            <div class="container max-w-sm">
+                <div class="section-header text-center">
+                    <span class="section-tag">Got Questions?</span>
+                    <h2 class="section-title">Frequently Asked</h2>
+                </div>
+
+                <div class="faq-container">
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h3>Do you take bulk catering reservations?</h3>
+                            <i data-lucide="chevron-down" class="faq-arrow"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Yes, we offer catering services for family parties, corporate events, and wedding functions. Contact our event desk for customized menu planning.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h3>Is valet parking facility available?</h3>
+                            <i data-lucide="chevron-down" class="faq-arrow"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Yes, we have dedicated, complimentary valet parking for all dining guests visiting our Royal Taste lounge.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h3>Do you serve 100% Halal/pure veg options?</h3>
+                            <i data-lucide="chevron-down" class="faq-arrow"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Yes. Our non-veg dishes are sourced Halal, and we operate separate dedicated preparation workstations for veg and non-veg orders to ensure total dietary integrity.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h3>How do I cancel my online table reservation?</h3>
+                            <i data-lucide="chevron-down" class="faq-arrow"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>You can cancel or reschedule by clicking the cancel link in your reservation confirmation email, or simply calling our helpline at least 1 hour in advance.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Reservation & Contact Section -->
+        <section id="reservation" class="section reservation-section scroll-reveal">
+            <div class="container">
+                <div class="grid grid-2">
+                    
+                    <!-- Table Booking Card -->
+                    <div class="glass-card reservation-card">
+                        <div class="reservation-header">
+                            <span class="section-tag">Save a Spot</span>
+                            <h2 class="section-title h3">Online Reservation</h2>
+                            <p class="section-description">Fill the details to get an instant digital reservation code on your email and phone.</p>
+                        </div>
+
+                        <!-- Reservation Error Message Block -->
+                        <div id="res-error-box" class="error-box hidden">
+                            <i data-lucide="alert-circle"></i>
+                            <span id="res-error-text">Please correct the highlighted errors.</span>
+                        </div>
+
+                        <form id="reservation-form" class="reservation-form" novalidate>
+                            <div class="form-group">
+                                <label for="res-name">Full Name</label>
+                                <div class="input-wrapper">
+                                    <i data-lucide="user" class="input-icon"></i>
+                                    <input type="text" id="res-name" placeholder="John Doe" required>
+                                </div>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="res-phone">Phone Number</label>
+                                    <div class="input-wrapper">
+                                        <i data-lucide="phone" class="input-icon"></i>
+                                        <input type="tel" id="res-phone" placeholder="9876543210" required>
+                                    </div>
+                                </div>
+                                <div class="form-group">
+                                    <label for="res-email">Email Address</label>
+                                    <div class="input-wrapper">
+                                        <i data-lucide="mail" class="input-icon"></i>
+                                        <input type="email" id="res-email" placeholder="john@example.com" required>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="res-date">Date</label>
+                                    <div class="input-wrapper">
+                                        <i data-lucide="calendar" class="input-icon"></i>
+                                        <input type="date" id="res-date" required>
+                                    </div>
+                                </div>
+                                <div class="form-group">
+                                    <label for="res-time">Time Slot</label>
+                                    <div class="input-wrapper">
+                                        <i data-lucide="clock" class="input-icon"></i>
+                                        <input type="time" id="res-time" required>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="res-guests">Number of Guests</label>
+                                <div class="input-wrapper">
+                                    <i data-lucide="users" class="input-icon"></i>
+                                    <input type="number" id="res-guests" min="1" max="30" value="2" required>
+                                </div>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-block" id="submit-res-btn">Confirm Reservation</button>
+                        </form>
+
+                        <!-- Reservation Success State -->
+                        <div id="reservation-success" class="reservation-success hidden">
+                            <div class="success-icon-box">
+                                <i data-lucide="check"></i>
+                            </div>
+                            <h3>Spot Confirmed!</h3>
+                            <p>Your table booking is successful. Save the reservation summary:</p>
+                            <div class="booking-summary-card">
+                                <p><strong>Name:</strong> <span id="sum-name"></span></p>
+                                <p><strong>Email/Phone:</strong> <span id="sum-contact"></span></p>
+                                <p><strong>Date & Time:</strong> <span id="sum-datetime"></span></p>
+                                <p><strong>Guests:</strong> <span id="sum-guests"></span> Guests</p>
+                                <p><strong>Booking Code:</strong> <span id="sum-code" class="text-accent" style="font-weight: 700; letter-spacing: 0.1em;"></span></p>
+                            </div>
+                            <button class="btn btn-secondary btn-sm" id="reset-res-btn">Book Another Table</button>
+                        </div>
+                    </div>
+
+                    <!-- Contact & Map Form -->
+                    <div class="contact-details-container" id="contact">
+                        <span class="section-tag">Reach Royal Taste</span>
+                        <h2 class="section-title">Get in Touch</h2>
+                        
+                        <div class="contact-cards-grid">
+                            <div class="contact-info-card">
+                                <i data-lucide="map-pin"></i>
+                                <div>
+                                    <h4>Visit Us</h4>
+                                    <p>45, Heritage Royal Court, Connaught Place, New Delhi - 110001</p>
+                                </div>
+                            </div>
+                            <div class="contact-info-card">
+                                <i data-lucide="phone"></i>
+                                <div>
+                                    <h4>Call Desk</h4>
+                                    <p>+91 11 4839 2700 / +91 98765 43210</p>
+                                </div>
+                            </div>
+                            <div class="contact-info-card">
+                                <i data-lucide="mail"></i>
+                                <div>
+                                    <h4>Support Mail</h4>
+                                    <p>reservations@royaltaste.com</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Mini Contact Message Form -->
+                        <form id="contact-form" class="mini-contact-form" novalidate>
+                            <h3>Send Message</h3>
+                            
+                            <div id="contact-error-box" class="error-box hidden">
+                                <i data-lucide="alert-circle"></i>
+                                <span id="contact-error-text">Message input error.</span>
+                            </div>
+
+                            <div class="form-group">
+                                <input type="text" id="contact-name" placeholder="Your Name" required>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <input type="email" id="contact-email" placeholder="Email Address" required>
+                                </div>
+                                <div class="form-group">
+                                    <input type="tel" id="contact-phone" placeholder="Phone (10 Digits)" required>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <textarea id="contact-message" rows="3" placeholder="Write message..." required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-secondary btn-sm" id="submit-contact-btn">Send Message</button>
+                        </form>
+
+                        <!-- Google Maps Mock Frame -->
+                        <div class="map-wrapper">
+                            <div class="map-placeholder royal-gradient-bg">
+                                <i data-lucide="map" class="map-icon"></i>
+                                <span>Google Maps View (Connaught Place, New Delhi)</span>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Newsletter Subscription Banner -->
+        <section class="newsletter-section scroll-reveal">
+            <div class="container newsletter-card">
+                <div class="newsletter-text">
+                    <h3>Subscribe to the Royal Newsletter</h3>
+                    <p>Get monthly food offers, premium chef-special recipes, and exclusive tables priority reservation codes.</p>
+                </div>
+                <form id="newsletter-form" class="newsletter-form">
+                    <input type="email" id="newsletter-email" placeholder="Your email address" required>
+                    <button type="submit" class="btn btn-primary">Subscribe</button>
+                </form>
+                <p id="newsletter-status" class="newsletter-status hidden"></p>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-info">
+                <a href="#" class="logo footer-logo"><span class="logo-accent">ROYAL</span>TASTE</a>
+                <p>Establishing the gold standard of legacy fine dining, slower cooked Mughlai, and premium tandoor selections since 2012.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Instagram"><i data-lucide="instagram"></i></a>
+                    <a href="#" aria-label="Facebook"><i data-lucide="facebook"></i></a>
+                    <a href="#" aria-label="Twitter"><i data-lucide="twitter"></i></a>
+                    <a href="#" aria-label="Map"><i data-lucide="map"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-hours">
+                <h3>Royal Hours</h3>
+                <p>Lunch Buffet<br><span>12:00 PM - 4:00 PM</span></p>
+                <p>Dinner Seating<br><span>7:00 PM - 1:00 AM</span></p>
+            </div>
+            
+            <div class="footer-links">
+                <h3>Quick Navigation</h3>
+                <ul>
+                    <li><a href="#hero">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#gallery">Gallery</a></li>
+                    <li><a href="#testimonials">Reviews</a></li>
+                    <li><a href="#reservation">Book Table</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Royal Taste Restaurant. All rights reserved. Crafted with authentic gold standard hospitality.</p>
+        </div>
+    </footer>
+
+    <!-- Back to Top Trigger Button -->
+    <button class="back-to-top" id="back-to-top" aria-label="Back to Top">
+        <i data-lucide="arrow-up"></i>
+    </button>
+
+    <script src="app.js"></script>
+</body>
+</html>
